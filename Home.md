@@ -4,4 +4,6 @@ Please remember: you should expect to encounter bugs and crashes with Northstar,
 
 If you do encounter issues that this guide doesn't have a fix for, you can get support in the [Discord](https://northstar.tf/discord).
 
+<p align="center">
 ![](https://i.ibb.co/N9TQ0Lb/apps-53167-64302060751336384-06dcc399-689f-4591-91ef-d0720a2cc135.jpg)
+</p>
